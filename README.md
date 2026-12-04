@@ -1,16 +1,17 @@
-## Hi there 👋
+![kyouki.exe — secret room unlocked](./assets/secret-room.svg)
 
-<!--
-**kyouki-ai/kyouki-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Секретная комната открыта.** Дальше игра без туториала.
 
-Here are some ideas to get you started:
+<details>
+<summary>▸ Проверить инвентарь</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
++  1 сохранение перед боссом
++  3 идеи, которые «на пять минут»
++  1 пиксельная зайка. Теперь она в группе.
+-  Инструкция не найдена
+```
+
+</details>
+
+<sub>Подсказка: даже если в комнате нет выхода, проверь стену справа.</sub>
